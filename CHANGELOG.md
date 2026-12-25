@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-19)
+## Unreleased (2026-12-25)
 
 <section class="features">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`d719808`](https://github.com/stdlib-js/stdlib/commit/d719808bd1d728982c7ad9f25878f9ac1d2517bf) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`fcb2cd0`](https://github.com/stdlib-js/stdlib/commit/fcb2cd0c362b98047cdedf6710dd321847e7dabd) - **docs:** fix variance equations [(#17637)](https://github.com/stdlib-js/stdlib/pull/17637) _(by Philipp Burckhardt)_
 -   [`c6c4f61`](https://github.com/stdlib-js/stdlib/commit/c6c4f6148d42d520ee377a504dfc38669a86ceba) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`1e93479`](https://github.com/stdlib-js/stdlib/commit/1e9347953a0a5cd40ccc11505a0c31d9e87ddbff) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
